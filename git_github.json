@@ -1,0 +1,1093 @@
+[
+  {
+    "id": 1,
+    "question": "Vilken autentiseringsmetod rekommenderas som den säkraste och mest moderna standarden för GitHub-åtkomst?",
+    "answer": "SSH-nycklar (Secure Shell) är den säkraste metoden eftersom de använder kryptografiska nyckelpar och inte kräver lösenordsinmatning varje gång. De fungerar dessutom väl med tvåfaktorsautentisering (2FA). Till skillnad från HTTPS-metoden, där du behöver ange lösenord eller använda en Personal Access Token (PAT) varje gång, ger SSH en automatisk och säker anslutning. Ett exempel är när du klonar ett repository: du använder `git clone git@github.com:användarnamn/repo.git` istället för HTTPS-URL:en.",
+    "keywords": [
+      "SSH-nycklar",
+      "Säkrare",
+      "Ingen lösenordinmatning",
+      "Modern standard"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Vilka två globala Git-konfigurationsinställningar måste sättas för att identifiera den som gör commits?",
+    "answer": "Du måste globalt sätta ditt namn (`user.name`) och din e-postadress (`user.email`). Dessa uppgifter bifogas som metadata till varje commit du gör, vilket gör det spårbart vem som gjorde ändringen. E-postadressen ska vara samma som den du använder på GitHub. Ett exempel på kommandot är `git config --global user.name \"Ditt Fullständiga Namn\"`.",
+    "keywords": [
+      "user.name",
+      "user.email",
+      "git config --global",
+      "Metadata"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Vad är en Personal Access Token (PAT) och i vilka situationer kan den användas som ett alternativ till SSH?",
+    "answer": "En Personal Access Token (PAT) är ett säkert alternativ till lösenord, främst använt när du föredrar HTTPS över SSH, arbetar på en delad dator, eller behöver programmatisk åtkomst. PAT fungerar som ett tillfälligt lösenord, men med begränsad \"scope\" (behörighet) och utgångstid. När du använder HTTPS för att klona eller pusha kod, kan du ange PAT när du ombeds att ange lösenordet.",
+    "keywords": [
+      "PAT",
+      "HTTPS-alternativ",
+      "Programmatisk åtkomst",
+      "Lösenordsersättning"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Hur genererar man en ny SSH-nyckel med den rekommenderade moderna och säkra krypteringstypen?",
+    "answer": "Du genererar nyckeln med kommandot `ssh-keygen -t ed25519 -C \"din.email@example.com\"`. Ed25519 är den rekommenderade moderna och säkra krypteringstypen. Under processen är det avgörande att lägga till en stark lösenfras (passphrase) för att skydda din privata nyckel, även om du kan hoppa över det (vilket inte rekommenderas).",
+    "keywords": [
+      "ssh-keygen",
+      "ed25519",
+      "Passphrase",
+      "Kryptering"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Vad är standardgrenen i Git efter att ha kört den rekommenderade grundkonfigurationen, och vilket kommando ställer in den?",
+    "answer": "Standardgrenen sätts till `main`. Detta ställs in med kommandot `git config --global init.defaultBranch main`. Tidigare var standarden ofta 'master', men 'main' är nu den moderna standarden.",
+    "keywords": [
+      "main",
+      "init.defaultBranch",
+      "Standardgren",
+      "Master"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Nämn två viktiga säkerhetsrutiner som ska följas vid hantering av Personal Access Tokens (PAT).",
+    "answer": "Du ska behandla din PAT som ett lösenord. Två viktiga rutiner är att **sätta en kort utgångstid** och att **använda minimal scope** (minimal behörighet). Om din PAT skulle komprometteras, bör du återkalla den omedelbart.",
+    "keywords": [
+      "Kort utgångstid",
+      "Minimal scope",
+      "Återkalla",
+      "Lösenord"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Nämn tre kritiska säkerhetsrutiner för hantering av SSH-nycklar.",
+    "answer": "Det är viktigt att **använda passphrase** för SSH-nycklarna och att **aldrig dela din privata nyckel**. Dessutom bör du **rotera nycklar regelbundet** (t.ex. årligen) och ta bort gamla nycklar från GitHub. Dessa rutiner minimerar risken vid kompromettering.",
+    "keywords": [
+      "Passphrase",
+      "Dela aldrig privat nyckel",
+      "Rotera nycklar",
+      "Årligen"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Hur testar man en nyuppsatt SSH-anslutning till GitHub för att säkerställa att autentiseringen lyckats?",
+    "answer": "Du testar anslutningen genom att köra kommandot `ssh -T git@github.com`. Om det lyckas, förväntas du få ett meddelande som bekräftar din autentisering, även om GitHub inte ger shell-åtkomst. Detta bevisar att din publika nyckel är korrekt uppsatt på GitHub och kan matcha din lokala privata nyckel.",
+    "keywords": [
+      "ssh -T",
+      "Testa anslutning",
+      "Autentisering",
+      "GitHub"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Vad specificerar `requirements.txt` i en Flask-applikation och varför är den viktig vid deployment till Render?",
+    "answer": "Filen listar alla Python-paket din app behöver för att fungera, som Flask och Gunicorn. Render läser automatiskt denna fil och kör `pip install -r requirements.txt` för att installera beroendena, vilket säkerställer att appen fungerar likadant i produktionsmiljön som lokalt. Exempel på innehåll: `Flask==2.3.3`.",
+    "keywords": [
+      "requirements.txt",
+      "Python-paket",
+      "Beroenden",
+      "pip install"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Vilka är de fyra minimifilerna som behövs för en fungerande Flask-applikation som ska deployas till Render?",
+    "answer": "De fyra nödvändiga filerna för en minimal, fungerande Flask-app för deployment är: `app.py` (Flask-applikationen), `requirements.txt` (beroenden), `Procfile` (deployment-instruktioner) och `.gitignore` (filer som ska ignoreras av Git). Dessa säkerställer att appen kan köras, hantera beroenden och startas korrekt på Render.",
+    "keywords": [
+      "app.py",
+      "requirements.txt",
+      "Procfile",
+      ".gitignore",
+      "Minimifiler"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Vad är syftet med filen `Procfile` i en Flask-applikation som deployas till Render?",
+    "answer": "`Procfile` innehåller instruktioner för Render om hur applikationen ska köras, särskilt vilken webbserver som ska användas. Det definierar processen som Render startar. Exempel på innehåll är `web: gunicorn --bind 0.0.0.0:$PORT app:app`, vilket talar om att använda Gunicorn som produktionsserver.",
+    "keywords": [
+      "Procfile",
+      "Deployment-instruktioner",
+      "Render",
+      "gunicorn"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Vilket kommando specificeras i Procfile för att starta Flask-appen i produktionsmiljö (Render)?",
+    "answer": "Kommandot är `web: gunicorn --bind 0.0.0.0:$PORT app:app`. `gunicorn` är den produktionswebbserver som används. `--bind 0.0.0.0:$PORT` säger åt Gunicorn att lyssna på den port Render tilldelar applikationen, och `app:app` instruerar att köra app-variabeln från app.py-filen.",
+    "keywords": [
+      "gunicorn",
+      "Procfile",
+      "Produktion",
+      "$PORT"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Vad är Gunicorn och varför rekommenderas den framför Flasks inbyggda utvecklingsserver i produktionsmiljö?",
+    "answer": "Gunicorn är en produktionswebbserver designad för att hantera riktig trafik. Den är säkrare, använder flera workers (trådar) och är robust, till skillnad från Flasks utvecklingsserver som endast är bra för lokal utveckling och kraschar under last. Flask-dokumentationen rekommenderar starkt att inte använda utvecklingsservern i produktion.",
+    "keywords": [
+      "Gunicorn",
+      "Produktionsserver",
+      "Flera workers",
+      "Säker"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Vad betyder dekoratören `@app.route('/')` i en Flask-applikation?",
+    "answer": "Detta är en dekoratör som mappar en specifik URL-väg till en Python-funktion. När en användare besöker den rot-URL:en (`/`), körs den dekorerade funktionen. Till exempel, `@app.route('/') def hello_world():` körs när startsidan besöks.",
+    "keywords": [
+      "@app.route",
+      "Dekoratör",
+      "URL-mappning",
+      "Rot-URL"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Vilken är den primära skillnaden mellan Utveckling (lokalt) och Produktion (Render) gällande felsökning (`debug`)?",
+    "answer": "I utveckling (lokalt) körs appen med `debug=True`, vilket visar hjälpsamma felmeddelanden och laddar om ändringar automatiskt. I produktion (Render) är `debug=False` för säkerhets skull och för att applikationen ska hantera riktig trafik. Applikationen körs lokalt på port 5000, men Render tilldelar dynamiskt en `$PORT`.",
+    "keywords": [
+      "debug=True",
+      "debug=False",
+      "Utveckling vs Produktion",
+      "Felsökning"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Nämn två typer av känsliga filer som typiskt inkluderas i `.gitignore` och varför.",
+    "answer": "Filer som `.env` (miljövariabler) bör ignoreras eftersom de innehåller hemligheter och känslig information som API-nycklar eller lösenord. Virtuella miljömappar som `venv/` ignoreras eftersom de är för stora och inte nödvändiga att ladda upp till repositoryt. Detta håller repositoryt rent och säkert.",
+    "keywords": [
+      ".env",
+      "venv/",
+      ".gitignore",
+      "Säkerhet"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Vilka är två begränsningar för gratisnivån vid deployment till Render?",
+    "answer": "En begränsning är **Spin down**, där tjänster stängs av efter 15 minuters inaktivitet. Detta leder till **Cold start** vid nästa besök, vilket innebär en uppstartstid på 2–3 minuter. Dessutom är det en RAM-gräns på 512 MB för applikationen.",
+    "keywords": [
+      "Spin down",
+      "Cold start",
+      "512 MB RAM",
+      "Gratisnivå"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Vad gör koden `app = Flask(__name__)` och vad representerar `__name__`?",
+    "answer": "Koden skapar en instans av Flask-applikationen. Variabeln `__name__` talar om för Flask namnet på den aktuella modulen, vilket hjälper Flask att veta var den ska hitta relaterade filer som templates och statiska filer. Detta `app`-objekt hanterar sedan alla inkommande webbförfrågningar.",
+    "keywords": [
+      "Flask instans",
+      "__name__",
+      "app-objekt",
+      "Webbförfrågningar"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Vad är Gitflow och vilka är dess fem huvudsakliga branch-typer?",
+    "answer": "Gitflow är en strukturerad branch-modell som ursprungligen beskrevs av Vincent Driessen. Den definierar olika branches för specifika ändamål. Huvudbranch-typerna är: **Master** (produktion), **Develop** (integration), **Feature** (ny utveckling), **Release** (förberedelse för release) och **Hotfix** (snabba fixar i produktion).",
+    "keywords": [
+      "Gitflow",
+      "Strukturerad",
+      "Master",
+      "Develop",
+      "Feature"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Vilken branch i Gitflow ska alltid vara stabil och redo att distribueras till produktion?",
+    "answer": "Det är **Master** (eller Main) branchen som alltid ska vara redo för produktion. Master-branchen innehåller den senaste releasen som är live. All utveckling och integration sker primärt i `Develop` eller Feature branches, och Master uppdateras först vid en bekräftad release.",
+    "keywords": [
+      "Master",
+      "Produktionsklar",
+      "Stabil",
+      "Release"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Nämn en fördel och en nackdel med att använda Gitflow-arbetsflödet.",
+    "answer": "En stor fördel är att Gitflow erbjuder en **strukturerad och tydlig arbetsmodell**, vilket är särskilt användbart för större team och komplexa projekt. En nackdel är att det kan leda till **hög komplexitet** och **långlivade branches**, vilket ökar risken för integrationsproblem och teknisk skuld.",
+    "keywords": [
+      "Strukturerad",
+      "Komplexitet",
+      "Långlivade branches",
+      "Stora team"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Vad är Trunk-Based Development (TBD) och vad är dess primära kännetecken?",
+    "answer": "Trunk-Based Development är ett workflow där utvecklare integrerar små, frekventa förändringar i en enda huvudbranch, kallad 'trunk' (ofta `main`). Kännetecknet är att **feature branches är kortlivade** och mergas tillbaka till huvudbranchen snabbt, med fokus på kontinuerlig integration. Detta kontrasterar mot Gitflows långlivade branches.",
+    "keywords": [
+      "Trunk-Based Development",
+      "Trunk",
+      "Kortlivade branches",
+      "Kontinuerlig integration"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Nämn två fördelar med Trunk-Based Development jämfört med Gitflow.",
+    "answer": "TBD främjar **kontinuerlig integration**, vilket minskar integrationsproblem och gör merging enklare. Det har också en **minskad komplexitet** och kräver mindre administrativt arbete jämfört med Gitflow, vilket är idealiskt för mindre team och snabb iteration.",
+    "keywords": [
+      "Minskad komplexitet",
+      "Snabb feedback",
+      "CI/CD",
+      "Enkelt arbetsflöde"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Nämn en nackdel med Trunk-Based Development.",
+    "answer": "En nackdel är att TBD **kräver hög nivå av disciplin** av teamet för att säkerställa att ändringarna är små och ofta integrerade. Dessutom finns en ökad risk för **instabilitet i huvudbranchen** på grund av frekventa förändringar, vilket kräver robusta test- och CI/CD-pipelines.",
+    "keywords": [
+      "Hög disciplin",
+      "Instabilitet",
+      "Huvudbranch",
+      "Robusta tester"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "När är Trunk-Based Development (TBD) idealt att använda?",
+    "answer": "TBD är idealt för team som siktar på **kontinuerlig integration och leverans (CI/CD)**. Det passar bra i miljöer där smidighet och snabba feedback-loopar är avgörande, som i moderna DevOps-miljöer, och är ofta bättre för mindre team.",
+    "keywords": [
+      "CI/CD",
+      "Agilt",
+      "Snabb utveckling",
+      "DevOps"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Vad är syftet med Hotfix branches i Gitflow?",
+    "answer": "Hotfix branches används för att snabbt kunna isolera och implementera **fixar i produktion** utan att störa den pågående utvecklingen i Develop-branchen. När fixen är klar mergas den in i både Master (produktion) och Develop.",
+    "keywords": [
+      "Hotfix",
+      "Produktionsfix",
+      "Snabba fixar",
+      "Master branch"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Varför bör en grupp skapa en GitHub-organisation istället för att bara använda ett privat konto?",
+    "answer": "En organisation gör det möjligt att **samla en eller flera repositories under ett och samma paraply**. Detta är viktigt för samarbete, då det ger en central plats för gruppens projekt och underlättar hanteringen av medlemmar och deras åtkomst över flera repos.",
+    "keywords": [
+      "Organisation",
+      "Paraply",
+      "Samarbete",
+      "Flera repositories"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Vilken roll rekommenderas att minst två personer i en GitHub-organisation har, och varför?",
+    "answer": "Minst två personer bör vara **Owners** (administratörer) i organisationen. Detta ger dem fullständiga rättigheter, och det fungerar som en säkerhetsåtgärd: om en administratör får problem med sitt konto eller blir frånvarande, finns det alltid en till som har kontroll.",
+    "keywords": [
+      "Owners",
+      "Administratörer",
+      "Säkerhetskopia",
+      "Rättigheter"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Vad är en Monolitisk Arkitektur i relation till Git repositories?",
+    "answer": "Inom en monolitisk arkitektur samlas **hela systemet i en enda repository**. Det innebär att alla kodbaser och komponenter för projektet finns i samma Git-repository.",
+    "keywords": [
+      "Monolitisk",
+      "En enda repository",
+      "Hela systemet",
+      "Arkitektur"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Hur struktureras repositories när man använder Microservices-arkitektur?",
+    "answer": "Inom microservices-arkitektur har **varje liten komponent eller funktionalitet sin egna repository**. Till exempel, istället för ett stort repo, kan du ha separata repos för en `Product Provider`, en `Account Provider` och en `Order Provider`.",
+    "keywords": [
+      "Microservices",
+      "Många repositories",
+      "Funktionalitet",
+      "Komponenter"
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Hur bör repositories namnges i en Microservices-arkitektur?",
+    "answer": "Repositories ska namnges efter den **funktionalitet** de tillhandahåller. Exempel är `product-provider` eller `account-provider`. De ska inte döpas efter personnamn, som 'Hans repo' eller 'Tommys repo', eftersom funktionaliteten är det viktiga, inte vem som äger koden.",
+    "keywords": [
+      "Funktionalitet",
+      "Product Provider",
+      "Account Provider",
+      "Namngivning"
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Förklara kort vad parprogrammering innebär och varför det rekommenderas.",
+    "answer": "Parprogrammering innebär att **två personer samarbetar vid samma arbetsstation**. En person skriver koden ('föraren') medan den andra tittar på, granskar och hjälper till att lösa problem ('navigatören'). Detta är att föredra för att öva samarbete, hjälpa till att hitta lösningar, och få snabb granskning av koden.",
+    "keywords": [
+      "Parprogrammering",
+      "Samarbete",
+      "Granskning",
+      "Två personer"
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Vad är Git?",
+    "answer": "Git är ett **open-source, distribuerat versionskontrollverktyg** (Distributed Version Control tool). Det utvecklades av Linus Torvalds. Git låter utvecklare spara en historik av kodändringar (commits) och möjliggör samarbete genom att hantera delning av kod.",
+    "keywords": [
+      "Versionskontroll",
+      "Distribuerat",
+      "Open-source",
+      "Verktyg"
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Vad är GitHub och hur skiljer det sig från Git?",
+    "answer": "GitHub är en **tjänst eller plattform** som hostar Git-repositories i molnet. Git är själva versionskontrollprogramvaran. GitHub gör det enklare att samarbeta, tillhandahåller säkerhetsfunktioner (som autentisering) och arbetsflöden (som Pull Requests) som Git inte har inbyggt.",
+    "keywords": [
+      "GitHub",
+      "Molntjänst",
+      "Hosting",
+      "Git vs GitHub"
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Vad kallas en sparad ögonblicksbild (snapshot) av projektets filer i Git, och vad motsvarar det?",
+    "answer": "En sparad ögonblicksbild kallas en **commit**. Detta motsvarar en 'save point' i ett videospel; det är en kontrollpunkt där du vet att koden fungerade, och du kan enkelt återvända till det tillståndet vid behov. Varje commit har ett unikt ID (hash).",
+    "keywords": [
+      "Commit",
+      "Snapshot",
+      "Save point",
+      "Checkpoint"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Vad är ett Git Repository?",
+    "answer": "Ett Git repository, eller 'repo', är en mapp som ligger vid roten av ditt projekt och **underhåller historiken av alla commits**. Repositoryt spårar också grenar, håller koll på fjärranslutna repositories (remote repositories) och lagrar konfigurationsinformation. När du initierar Git skapas den dolda `.git`-mappen inuti ditt repo.",
+    "keywords": [
+      "Repository",
+      "Historik",
+      ".git-mapp",
+      "Projektmapp"
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Vad gör kommandot `git clone` och när används det?",
+    "answer": "`git clone` används för att **kopiera ett befintligt fjärrrepository** (remote repository, t.ex. från GitHub) till din lokala maskin. Det skapar en lokal kopia av repositoryt, inklusive all commit-historik och konfiguration. Du använder det typiskt bara första gången du börjar arbeta med ett projekt.",
+    "keywords": [
+      "git clone",
+      "Kopiera",
+      "Remote repository",
+      "Lokal maskin"
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Vad är syftet med `git add` och vad är 'staging area'?",
+    "answer": "`git add` lägger till ändringar i Gits **staging area** (index). Staging area är ett mellanområde mellan din arbetsyta och nästa commit, där du bestämmer vilka specifika ändringar som ska inkluderas i nästa ögonblicksbild. Genom att köra `git add` talar du om för Git att spåra filen eller ändringen.",
+    "keywords": [
+      "git add",
+      "Staging area",
+      "Index",
+      "Inkludera i commit"
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Vad betyder det när en fil är 'untracked' i Git, och hur ändrar man det?",
+    "answer": "En untracked fil är en ny fil som Git känner till finns på filsystemet, men som du inte har bett Git att spåra eller inkludera i nästa commit. Git ignorerar den tills du uttryckligen lägger till den. För att börja spåra filen och flytta den till staging area använder du kommandot `git add [filnamn]`.",
+    "keywords": [
+      "Untracked",
+      "Ny fil",
+      "Spåra",
+      "git add"
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Hur skapar man en commit med ett beskrivande meddelande (som rekommenderas) från kommandoraden?",
+    "answer": "Du skapar en commit med kommandot `git commit -m \"Ditt meddelande här\"`. Flaggan `-m` används för att skicka med ett meddelande direkt, vilket rekommenderas istället för att öppna en extern redigerare som Vim. Meddelandet ska vara informativt och kortfattat, helst beskriva vad committen åstadkom.",
+    "keywords": [
+      "git commit -m",
+      "Meddelande",
+      "Vim",
+      "Oneliner"
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Vad gör kommandot `git push` och vad krävs för att det ska fungera mot GitHub?",
+    "answer": "`git push` skickar dina **lokala commits** (din commit-historik) till det fjärrrepository (remote repository) du klonade från, till exempel på GitHub. För att det ska fungera måste din autentisering vara korrekt inställd, vanligtvis via SSH-nycklar eller en Personal Access Token (PAT).",
+    "keywords": [
+      "git push",
+      "Skicka commits",
+      "Remote repository",
+      "Autentisering"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Vad gör kommandot `git pull` och varför är det viktigt i samarbete?",
+    "answer": "`git pull` används för att **hämta andras ändringar** från fjärrrepositoryt och merga dem direkt in i din lokala arbetsyta. Det är en kombination av `git fetch` (hämta information) och `git merge` (slå samman). Detta är nödvändigt för att hålla ditt lokala repository uppdaterat med teamets arbete.",
+    "keywords": [
+      "git pull",
+      "Hämta ändringar",
+      "git fetch + git merge",
+      "Synkronisera"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Förklara skillnaden mellan `git pull` och `git fetch`.",
+    "answer": "`git fetch` hämtar all information om ändringar från fjärrrepositoryt till ditt lokala repository, men **uppdaterar inte dina faktiska filer** i arbetsytan. `git pull` är mer aggressivt; det utför en `fetch` och sedan en `merge`, vilket omedelbart flyttar kodändringarna in i din arbetsyta. Fetch är bra om du vill se ändringar innan de appliceras.",
+    "keywords": [
+      "git fetch",
+      "git pull",
+      "Uppdaterar arbetsyta",
+      "Merge"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Vad gör kommandot `git init` och vad är dess främsta effekt på filsystemet?",
+    "answer": "`git init` används för att **initialisera ett nytt Git repository** i den aktuella mappen. Det skapar den dolda `.git`-mappen i projektets rot. Denna mapp innehåller all konfigurationsinformation, historik, och grenar för ditt repository. Kommandot körs normalt bara en gång per projekt.",
+    "keywords": [
+      "git init",
+      "Initialisera",
+      ".git-mapp",
+      "Endast en gång"
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Vad visar kommandot `git log`?",
+    "answer": "`git log` visar den **fullständiga historiken av commits** i ditt repository. Den ger detaljer som commit ID (hash), författare (namn och e-post), datum och commit-meddelandet. Du kan använda `git log --oneline` för en kortare, enklare vy.",
+    "keywords": [
+      "git log",
+      "Historik",
+      "Commit ID",
+      "--oneline"
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Vad är en 'Atomic Commit' och varför är det en bra praxis?",
+    "answer": "En Atomic Commit (Atomärt Commit) följer principen att **en commit ska göra en jobb** (one commit does one job). Detta innebär att varje commit är centrerat kring en enda funktion, komponent eller fix. Det gör historiken renare och mer lättläst, vilket förenklar granskning och återställning (revert).",
+    "keywords": [
+      "Atomic Commit",
+      "En uppgift",
+      "Återställning",
+      "Fokus"
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Hur kan du se statusen för ditt Git-repository, inklusive filer i staging area och untracked files?",
+    "answer": "Du använder kommandot `git status`. Detta kommando ger en statusrapport som visar vilken branch du är på, vilka filer som är ändrade men inte staged, och vilka filer som är staged och redo att committas. Det är en bra vana att köra detta ofta.",
+    "keywords": [
+      "git status",
+      "Staging area",
+      "Untracked files",
+      "Branch"
+    ]
+  },
+  {
+    "id": 48,
+    "question": "Vad gör kommandot `git reset --hard [commit ID]`?",
+    "answer": "`git reset --hard [commit ID]` **rullar tillbaka (resets) din lokala arbetsyta och historik** till den angivna commiten. Alla ändringar och commits som gjorts *efter* den specificerade commiten tas bort permanent från arbetsytan och Git-indexet. Använd detta med försiktighet eftersom du förlorar arbete.",
+    "keywords": [
+      "git reset --hard",
+      "Återställning",
+      "Förlora ändringar",
+      "Skriver om historik"
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Vad gör kommandot `git revert [commit ID]` och hur skiljer det sig från `git reset --hard`?",
+    "answer": "`git revert [commit ID]` tar bort ändringarna som introducerades i en **specifik commit** genom att skapa en *ny* commit. Till skillnad från `reset --hard`, som tar bort all efterföljende historik, ändrar `revert` inte historiken; det är en 'kirurgisk' borttagning av en specifik uppsättning ändringar. Exempel: Om du gjorde en commit som kraschade appen, kan du reverta just den commiten och behålla alla andra.",
+    "keywords": [
+      "git revert",
+      "Ny commit",
+      "Kirurgisk borttagning",
+      "Behåller historik"
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Vad är en merge conflict och vad är det enda sättet att lösa den?",
+    "answer": "En merge conflict (sammanfogningskonflikt) uppstår när **samma fil har ändrats i två separata grenar** och Git inte automatiskt kan bestämma vilken version som ska behållas. Det enda sättet att lösa det är att **manuellt gå in i filen** och redigera den för att bestämma vilken kod som ska inkluderas och ta bort konfliktsmarkörerna (som `<<<<<<<` och `=======`).",
+    "keywords": [
+      "Merge conflict",
+      "Samma fil",
+      "Två grenar",
+      "Manuell lösning"
+    ]
+  },
+  {
+    "id": 51,
+    "question": "Vad är Git Stash och när används det typiskt?",
+    "answer": "Git Stash är en **tillfällig lagringsplats (hylla)** för att spara dina ofärdiga, ostagede eller stagede ändringar. Det används typiskt när du arbetar på en branch och plötsligt måste byta till en annan branch (t.ex. för att fixa en brådskande bugg) utan att committa ditt pågående arbete. När du är klar, använder du `git stash pop` för att ta tillbaka ändringarna.",
+    "keywords": [
+      "Git Stash",
+      "Temporär",
+      "Okommitterade ändringar",
+      "Byta branch"
+    ]
+  },
+  {
+    "id": 52,
+    "question": "Hur tar du tillbaka de ändringar du har sparat med `git stash`?",
+    "answer": "Du använder kommandot `git stash pop`. Detta kommando applicerar de stashede ändringarna tillbaka till din nuvarande branch och tar samtidigt bort dem från stash-listan. Om du vill behålla ändringarna i listan kan du använda `git stash apply`.",
+    "keywords": [
+      "git stash pop",
+      "Återställa",
+      "Stashed changes",
+      "Apply"
+    ]
+  },
+  {
+    "id": 53,
+    "question": "Vad är en Git Branch?",
+    "answer": "En Git branch är en **isolerad utvecklingsmiljö** som fungerar som en alternativ tidslinje, där utvecklare kan göra ändringar utan att påverka huvudlinjen (`main` eller `master`). Det gör att du kan experimentera, ta risker eller arbeta på nya funktioner parallellt med andra. Varje branch pekar på en specifik commit-historik.",
+    "keywords": [
+      "Branch",
+      "Isolerad miljö",
+      "Alternativ tidslinje",
+      "Experimentera"
+    ]
+  },
+  {
+    "id": 54,
+    "question": "Vilka är de två vanligaste sätten att slå samman ändringar från en branch till en annan i Git?",
+    "answer": "De två vanligaste sätten är **Git Merge** och **Git Rebase**. Merge slår ihop ändringarna och skapar en ny 'merge commit'. Rebase skriver om historiken genom att applicera commits från en branch ovanpå en annan, vilket skapar en linjär historik.",
+    "keywords": [
+      "Git Merge",
+      "Git Rebase",
+      "Slå samman",
+      "Historik"
+    ]
+  },
+  {
+    "id": 55,
+    "question": "Förklara skillnaden i hur Git Merge och Git Rebase hanterar commit-historiken vid sammanslagning.",
+    "answer": "Git **Merge** behåller den ursprungliga historiken intakt och skapar en ny, 'superfluous' merge commit, vilket leder till en divergent (grenad) historik. Git **Rebase** skriver om historiken till en enda, linjär tidslinje genom att flytta commits, och eliminerar därmed den onödiga merge commiten. Rebase gör historiken renare men kan vara riskabelt om commits redan delats.",
+    "keywords": [
+      "Merge commit",
+      "Linjär historik",
+      "Skriva om historik",
+      "Rebase"
+    ]
+  },
+  {
+    "id": 56,
+    "question": "I vilket scenario är det extremt farligt att använda `git rebase`?",
+    "answer": "Det är farligt att rebasea commits som du **redan har delat (pushat) med andra kollegor** eller till ett publikt fjärrrepository. Eftersom rebase skriver om historiken (ändrar commit ID:n), skulle det skapa konflikter och förvirring för alla andra som baserat sitt arbete på den gamla historiken. Använd rebase endast på lokal, odelad historik eller på sidobranches som inte delats.",
+    "keywords": [
+      "Dela commits",
+      "Rewrite history",
+      "Farosignal",
+      "Master Branch"
+    ]
+  },
+  {
+    "id": 57,
+    "question": "Vilket kommando används för att både skapa en ny gren och omedelbart byta till den?",
+    "answer": "Du kan använda antingen `git switch -c [branch-namn]` eller `git checkout -b [branch-namn]`. Flaggan `-c` eller `-b` indikerar att du vill skapa en ny branch och omedelbart växla till den. Exempel: `git switch -c ny-feature`.",
+    "keywords": [
+      "git switch -c",
+      "git checkout -b",
+      "Skapa branch",
+      "Byt branch"
+    ]
+  },
+  {
+    "id": 58,
+    "question": "Vad är en Pull Request (PR) och vilken roll spelar den i GitHub-arbetsflödet?",
+    "answer": "En Pull Request (PR) är en **formell begäran** till en repository-ägare om att dra in (pull) de ändringar du har gjort i din feature branch till deras main/master branch. PR:en fungerar som ett arbetsflöde där koden kan granskas av seniora teammedlemmar innan den merges, vilket säkerställer kvalitet och stabilitet.",
+    "keywords": [
+      "Pull Request",
+      "Kodgranskning",
+      "Workflow",
+      "Merge"
+    ]
+  },
+  {
+    "id": 59,
+    "question": "Vad gör kommandot `git cherry-pick [commit ID]`?",
+    "answer": "Cherry-pick används för att **kirurgiskt flytta ändringarna från en enskild commit** från en branch till din nuvarande branch. Det är användbart när du bara vill ha en liten del av arbetet från en annan branch utan att merga hela historiken. Till skillnad från `revert`, som tar bort, applicerar `cherry-pick` ändringar.",
+    "keywords": [
+      "git cherry-pick",
+      "Enskild commit",
+      "Kirurgisk",
+      "Applicera"
+    ]
+  },
+  {
+    "id": 60,
+    "question": "Vad gör kommandot `git diff --staged`?",
+    "answer": "`git diff --staged` visar **skillnaderna mellan den version av filen som är i staging area** och den version som senast committades. Det är ett viktigt sätt att granska de exakta ändringarna innan du utför det slutliga `git commit`-kommandot. Resultatet använder `---` för den gamla versionen och `+++` för den nya versionen i staging area.",
+    "keywords": [
+      "git diff",
+      "staged",
+      "Skillnader",
+      "Granskning"
+    ]
+  },
+  {
+    "id": 61,
+    "question": "Vad gör flaggan `-a` eller `-am` i `git commit`?",
+    "answer": "Flaggan `-a` (eller `-am` i kombination med meddelande) instruerar Git att automatiskt **lägga till alla spårade, ändrade filer** till staging area, och sedan committa dem, utan att du behöver köra `git add .` först. Detta fungerar endast för filer som Git redan spårar; nya (untracked) filer måste fortfarande läggas till med `git add`.",
+    "keywords": [
+      "git commit -a",
+      "Automatisk add",
+      "Spårade filer",
+      "Genväg"
+    ]
+  },
+  {
+    "id": 62,
+    "question": "Vilken roll spelar `HEAD`-pekaren i Git?",
+    "answer": "`HEAD` är den pekare som **visar var du befinner dig i historiken just nu**. Den pekar vanligtvis på spetsen av den aktuella branchen (t.ex. `master` eller `main`). Genom att byta branch eller checka ut en specifik commit flyttas `HEAD`-pekaren.",
+    "keywords": [
+      "HEAD",
+      "Pekare",
+      "Aktuell position",
+      "Branch"
+    ]
+  },
+  {
+    "id": 63,
+    "question": "Vad kallas den process där en Git-historik komprimeras genom att slå ihop flera commits till en enda, renare commit?",
+    "answer": "Det kallas **Squashing**. Squashing görs vanligtvis med interaktiv rebase (`git rebase -i`). Detta är användbart för att rensa upp en feature branch historik innan den merges in i huvudbranchen, för att undvika att många små 'arbets-i-pågående'-commits förorenar huvudhistoriken.",
+    "keywords": [
+      "Squashing",
+      "git rebase -i",
+      "Komprimera commits",
+      "Ren historik"
+    ]
+  },
+  {
+    "id": 64,
+    "question": "Förklara Fast-Forward Merge och under vilka omständigheter den uppstår.",
+    "answer": "En Fast-Forward Merge är en enkel typ av sammanslagning som uppstår när det **inte har skett några nya commits på målbranchen** (t.ex. `main`) sedan feature branchen skapades. Git kan då helt enkelt flytta pekaren för målbranchen framåt till feature branchets senaste commit, utan att skapa en ny merge commit.",
+    "keywords": [
+      "Fast-Forward Merge",
+      "Målbranch",
+      "Ingen ny commit",
+      "Pekare"
+    ]
+  },
+  {
+    "id": 65,
+    "question": "Vad är Gits index (staging area) och hur representeras det i den dolda `.git`-mappen?",
+    "answer": "Gits index är mellanområdet där ändringar sparas inför nästa commit. Det är det utrymme där du förbereder dina ändringar. Indexet lagras i filen `index` inuti `.git`-mappen, även om du sällan interagerar med den filen direkt.",
+    "keywords": [
+      "Index",
+      "Staging area",
+      "Mellanområde",
+      ".git/index"
+    ]
+  },
+  {
+    "id": 66,
+    "question": "Vad händer med en Navbar.html-fil som skapats i en feature branch (t.ex. 'navbar') när du byter till Master-branchen?",
+    "answer": "När du byter från feature branchen till Master-branchen med `git switch master`, kommer **Navbar.html-filen att försvinna** från din arbetsyta. Detta beror på att Master-branchen inte känner till den filen ännu och varje branch har sin egen isolerade kodbas och filuppsättning.",
+    "keywords": [
+      "git switch",
+      "Försvinner",
+      "Isolerad kodbas",
+      "Branchbyte"
+    ]
+  },
+  {
+    "id": 67,
+    "question": "Vilka är de tre faserna i Gits arbetsflöde (från filändring till push)?",
+    "answer": "Arbetsflödet består av: 1. **Working Directory** (arbetsyta) där du redigerar filer; 2. **Staging Area** (index) dit du flyttar ändringar med `git add`; 3. **Local Repository** (lokalt repo) dit du sparar ändringarna med `git commit`. Slutligen kan du flytta det till **Remote Repository** (GitHub) med `git push`.",
+    "keywords": [
+      "Working Directory",
+      "Staging Area",
+      "Local Repository",
+      "git add, git commit"
+    ]
+  },
+  {
+    "id": 68,
+    "question": "Varför måste du slutföra eller stasha ändringar innan Git tillåter dig att byta branch?",
+    "answer": "Git hindrar dig från att byta branch om du har ostagede eller osparade ändringar som skulle **skrivas över i den nya branchen**. Om du försöker byta branch med ofärdigt arbete får du ett felmeddelande som föreslår att du committar eller stashar ändringarna för att undvika dataförlust.",
+    "keywords": [
+      "Överskrivning",
+      "git stash",
+      "Dataintegritet",
+      "Abort"
+    ]
+  },
+  {
+    "id": 69,
+    "question": "Vad är ett 'Remote Repository' och hur används det i Git?",
+    "answer": "Ett Remote Repository är en **onlinekopia av ditt projekt**, ofta hostat på en tjänst som GitHub. Det fungerar som en central källa för teamet och används för att pusha (skicka) lokala commits samt för att hämta (pull/fetch) teamets uppdateringar. När du klonar ett repo, sätts fjärrreferensen, ofta kallad `origin`.",
+    "keywords": [
+      "Remote Repository",
+      "GitHub",
+      "Origin",
+      "Central källa"
+    ]
+  },
+  {
+    "id": 70,
+    "question": "Vad är den officiella rekommendationen gällande tidsform när man skriver commit-meddelanden?",
+    "answer": "Den officiella rekommendationen är att använda **presens i imperativ form**. Tanken är att du ger en order till kodbasen. Exempelvis skriver du 'Add navigation bar to codebase' istället för 'Added navigation bar'.",
+    "keywords": [
+      "Presens",
+      "Imperativ form",
+      "Officiell rekommendation",
+      "Commit-meddelande"
+    ]
+  },
+  {
+    "id": 71,
+    "question": "Vad är syftet med filen `.gitconfig`?",
+    "answer": "Filen `.gitconfig` lagrar **konfigurationsinställningar** för Git. Detta inkluderar globala inställningar som `user.name` och `user.email`, samt vilken standardredigerare som ska användas för commit-meddelanden. Filen kan vara antingen global eller lokal för ett specifikt repository.",
+    "keywords": [
+      ".gitconfig",
+      "Global",
+      "user.name",
+      "Konfiguration"
+    ]
+  },
+  {
+    "id": 72,
+    "question": "Vad är filen `.gitignore` och varför är den viktig?",
+    "answer": "Filen `.gitignore` är en specialfil som läses av Git för att **specificera vilka filer eller mappar som ska ignoreras** och inte spåras i repositoryt. Detta är viktigt för att undvika att ladda upp känsliga filer (som `.env`) eller onödiga, stora filer (som cache-filer eller virtuella miljöer).",
+    "keywords": [
+      ".gitignore",
+      "Ignorera filer",
+      "Känslig info",
+      "Spåra inte"
+    ]
+  },
+  {
+    "id": 73,
+    "question": "Vad innebär det att en commit har en 'Parent Pointer'?",
+    "answer": "Varje commit har en 'Parent Pointer' som **pekar på den omedelbart föregående commiten**. Detta skapar den kedja av beroenden som utgör Gits historik. Endast den första commiten (root commit) pekar mot null eftersom den inte har någon föregångare.",
+    "keywords": [
+      "Parent Pointer",
+      "Hash-kedja",
+      "Föregående commit",
+      "Beroenden"
+    ]
+  },
+  {
+    "id": 74,
+    "question": "Vad är Git Cherry Pick, och hur skiljer det sig från Git Merge?",
+    "answer": "Git Cherry Pick är en operation där du **väljer ut en specifik commit** från en branch och applicerar dess ändringar på din nuvarande branch. Till skillnad från Merge, som försöker slå samman all historik mellan två punkter, är Cherry Pick kirurgiskt och applicerar bara ändringarna från den enskilda commiten.",
+    "keywords": [
+      "Cherry Pick",
+      "Enskild commit",
+      "Selektiv",
+      "Applicera"
+    ]
+  },
+  {
+    "id": 75,
+    "question": "Hur kan du återskapa en fil till det tillstånd den hade vid den senaste commiten?",
+    "answer": "Du kan använda kommandot `git restore [filnamn]`. Detta återskapar filen i arbetsytan till dess tillstånd i det senaste committet, vilket är användbart om du vill kassera lokala ändringar. Observera att du endast kan återställa till det senaste committet på detta sätt.",
+    "keywords": [
+      "git restore",
+      "Kassera lokala ändringar",
+      "Senaste commit",
+      "Återskapa fil"
+    ]
+  },
+  {
+    "id": 76,
+    "question": "Varför är det viktigt att skriva en Pull Request (PR) titel och beskrivning mycket noggrant?",
+    "answer": "PR-titeln och beskrivningen är avgörande för att **hjälpa maintainers att snabbt förstå vad ditt bidrag handlar om**. En detaljerad beskrivning som använder markdown och punktlistor för att förklara ändringarna minskar risken för missförstånd, snabbar upp granskningsprocessen och ökar chansen att din kod mergas.",
+    "keywords": [
+      "Pull Request",
+      "Maintainers",
+      "Detaljerad beskrivning",
+      "Granskning"
+    ]
+  },
+  {
+    "id": 77,
+    "question": "Vad är Gits 'commit ID' och vad används det till?",
+    "answer": "Ett Commit ID är en **lång, unik hash** (en kombination av bokstäver och siffror) som Git genererar för varje commit. Commit ID används för att unikt referera till en specifik 'save point' i historiken. Du kan använda de första 6–8 tecknen av hashen, då det oftast är tillräckligt unikt.",
+    "keywords": [
+      "Commit ID",
+      "Hash",
+      "Unik",
+      "Referenspunkt"
+    ]
+  },
+  {
+    "id": 78,
+    "question": "Vad visar kommandot `git diff` när det körs utan flaggan `--staged` i en arbetsyta med ändrade filer?",
+    "answer": "När `git diff` körs utan `--staged`, visar det **skillnaderna mellan filerna i din arbetsyta och filerna i staging area** (dvs. vilka ändringar du ännu inte lagt till i indexet). Det visar alltså vad du har ändrat men inte förberett inför nästa commit.",
+    "keywords": [
+      "git diff",
+      "Arbetsyta",
+      "Ostagade ändringar",
+      "Jämförelse"
+    ]
+  },
+  {
+    "id": 79,
+    "question": "Vad indikerar symbolerna `---` och `+++` i utdata från `git diff`?",
+    "answer": "Symbolerna indikerar de två versionerna av filen som jämförs. `---` representerar den första filversionen (File A, ofta innan staging) och `+++` representerar den andra filversionen (File B, ofta efter staging). Detta **indikerar inte borttagen eller tillagd kod**; det är bara etiketter för jämförelsen.",
+    "keywords": [
+      "--- och +++",
+      "Version A/B",
+      "Etiketter",
+      "Inte borttagen kod"
+    ]
+  },
+  {
+    "id": 80,
+    "question": "Vad är Trunk-Based Development (TBD) och när är det mindre lämpligt?",
+    "answer": "TBD är ett flöde där små, frekventa ändringar integreras direkt i huvudgrenen (`trunk`). Det är mindre lämpligt för team **utan en stark CI/CD-kultur** (Continuous Integration/Continuous Delivery) eller för komplexa projekt med många parallella utvecklingslinjer. Utan automatiska tester riskerar huvudgrenen att bli instabil.",
+    "keywords": [
+      "TBD",
+      "CI/CD-kultur",
+      "Instabil",
+      "Komplexa projekt"
+    ]
+  },
+  {
+    "id": 81,
+    "question": "Hur kan du tillfälligt byta din standardkodredigerare för commit-meddelanden till VS Code?",
+    "answer": "Du kan konfigurera Git globalt genom att ställa in kärnredigeraren till VS Code (som kallas `code` i terminalen) och lägga till flaggan `--wait`. Kommandot är `git config --global core.editor \"code --wait\"`. `--wait` gör att Git väntar tills du stänger VS Code-filen innan processen fortsätter.",
+    "keywords": [
+      "core.editor",
+      "VS Code",
+      "code --wait",
+      "Global konfiguration"
+    ]
+  },
+  {
+    "id": 82,
+    "question": "Vad händer i Gits historik om du misslyckas med att ange ett commit-meddelande och din redigerare (t.ex. Vim) öppnas?",
+    "answer": "Om du kör `git commit` utan `-m` öppnar Git din konfigurerade standardredigerare (som Vim eller VS Code) så att du kan skriva meddelandet. Redigeraren öppnas med en mall, och om du stänger den utan att spara ett meddelande, avbryts commiten. Om du fastnar i Vim, tryck på Escape, följt av `:q!` för att tvinga fram avslut.",
+    "keywords": [
+      "Vim",
+      "Redigerare",
+      "Commit-meddelande",
+      ":q!"
+    ]
+  },
+  {
+    "id": 83,
+    "question": "Varför är det viktigt att Git-historiken ska vara linjär och inte splittrad?",
+    "answer": "En linjär historik undviker onödiga 'merge commits' som inte bidrar med något faktiskt arbete, vilket gör historiken renare. Det gör det lättare att följa utvecklingslinjen och identifiera exakt var en bugg introducerades. Rebase är det verktyg som skapar denna linjära historik.",
+    "keywords": [
+      "Linjär",
+      "Merge commit",
+      "Ren historik",
+      "Följa utveckling"
+    ]
+  },
+  {
+    "id": 84,
+    "question": "Vad är skillnaden mellan att pusha med `git push origin main` och pusha med `git push -u origin main` (eller `--set-upstream`)?",
+    "answer": "`git push origin main` pushar koden för den gången. Flaggan `-u` (eller `--set-upstream`) **ställer in en Upstream** länk mellan din lokala `main`-branch och fjärrrepositoryts `origin/main`. Detta gör att du i framtiden bara kan skriva `git push` utan att ange `origin main` igen.",
+    "keywords": [
+      "-u",
+      "Upstream",
+      "Fjärrlänkning",
+      "git push"
+    ]
+  },
+  {
+    "id": 85,
+    "question": "Vad innebär det att en commit i Gits kedja är beroende av den föregående commiten?",
+    "answer": "Varje commit har en hash som genereras baserat på dess innehåll och **hashvärdet från den föregående commiten** (via Parent Pointer). Detta skapar en kryptografisk kedja där varje commit validerar den föregående. Om du ändrar en tidig commit, ändras hashen för alla efterföljande commits, vilket är grunden för hur Git spårar historik.",
+    "keywords": [
+      "Beroende",
+      "Hash",
+      "Parent Pointer",
+      "Kryptografisk kedja"
+    ]
+  },
+  {
+    "id": 86,
+    "question": "Vilken fil i Git-repositoryt (den dolda `.git`-mappen) innehåller information om var `HEAD` pekar?",
+    "answer": "Informationen om var `HEAD` pekar finns i filen `HEAD` inuti `.git`-mappen. Denna fil pekar oftast på en referens inom `refs/heads/`, som sedan pekar på den aktuella branchens senaste commit. När du byter branch uppdateras innehållet i `HEAD`.",
+    "keywords": [
+      ".git/HEAD",
+      "Pekare",
+      "Refs",
+      "Aktuell branch"
+    ]
+  },
+  {
+    "id": 87,
+    "question": "Vad är syftet med filen `README.md` i ett GitHub-repository?",
+    "answer": "`README.md` (skriven i Markdown-format) är den fil som **automatiskt visas på repositoryts startsida** på GitHub. Dess syfte är att ge dokumentation, instruktioner eller en kortfattad beskrivning av projektet. Exempelvis kan den visa projektets namn och en kopierbar URL.",
+    "keywords": [
+      "README.md",
+      "Markdown",
+      "Dokumentation",
+      "Startsida"
+    ]
+  },
+  {
+    "id": 88,
+    "question": "Förklara kort hur du kan flytta tillbaka din `HEAD`-pekare till en tidigare commit (t.ex. två commits tillbaka) utan att använda `git reset`.",
+    "answer": "Du använder kommandot `git checkout HEAD~2` (eller `git checkout [hash]`). Tilde-symbolen (`~`) följt av ett nummer indikerar hur många commits tillbaka du vill flytta `HEAD`-pekaren temporärt. Detta är användbart för att inspektera koden som den såg ut vid den tidpunkten.",
+    "keywords": [
+      "git checkout HEAD~N",
+      "Tilde",
+      "Tidsresa",
+      "Inspektera"
+    ]
+  },
+  {
+    "id": 89,
+    "question": "Vad är Gits 'Hooks' och varför används de av företag?",
+    "answer": "Git Hooks är **skript eller program** som kan exekveras automatiskt före eller efter specifika Git-händelser, som `pre-commit` eller `post-merge`. Företag använder Hooks för att kontrollera arbetsflöden, till exempel för att validera commit-meddelanden (t.ex. säkerställa att ticket-ID inkluderas) eller köra tester innan koden pushas.",
+    "keywords": [
+      "Hooks",
+      "Skript",
+      "Automatisering",
+      "pre-commit"
+    ]
+  },
+  {
+    "id": 90,
+    "question": "Vad är syftet med att 'Fork:a' ett repository på GitHub, särskilt vid Open Source-bidrag?",
+    "answer": "Att forka innebär att **du skapar en komplett, oberoende kopia** av ett repository på ditt eget GitHub-konto. Detta är det första steget i Open Source-bidrag, eftersom det ger dig en arbetsyta där du kan göra ändringar utan att påverka originalprojektet. Du skickar sedan en Pull Request från din fork till originalet.",
+    "keywords": [
+      "Fork",
+      "Kopia",
+      "Open Source",
+      "Oberoende"
+    ]
+  },
+  {
+    "id": 91,
+    "question": "Vilka är de rekommenderade inledande stegen innan man börjar skriva kod för att bidra till ett Open Source-projekt?",
+    "answer": "Det första steget är att **prata med maintainers** (grundare/underhållare) via Slack eller GitHub Issues för att diskutera vilket bidrag du planerar att göra. Sedan ska du **öppna ett Issue** på GitHub och få problemet/funktionen tilldelad dig. Detta förhindrar dubbelarbete.",
+    "keywords": [
+      "Prata med maintainers",
+      "Öppna Issue",
+      "Undvik dubbelarbete",
+      "Värde"
+    ]
+  },
+  {
+    "id": 92,
+    "question": "Vad gör kommandot `git stash list` och varför är det viktigt vid stashing?",
+    "answer": "`git stash list` visar **en lista över alla sparade stashes** (tillfälliga ändringar) som finns i ditt repository. Detta är viktigt eftersom stashes inte är begränsade till en specifik branch; de kan finnas kvar i repositoryt även om du byter branch. Du kan sedan referera till en specifik stash, t.ex. `stash@{0}`, för att applicera den.",
+    "keywords": [
+      "git stash list",
+      "Sparade ändringar",
+      "Referens",
+      "Tillfällig hylla"
+    ]
+  },
+  {
+    "id": 93,
+    "question": "Vad är en 'Divergent Branch' och vad är den vanligaste lösningen för att integrera den i huvudlinjen?",
+    "answer": "En divergent branch (grenad branch) är när **utveckling har skett parallellt** i både feature branchen och målbranchen (`main`). Lösningen är att integrera ändringarna, vilket kan göras antingen genom `git merge` (som behåller båda historierna och skapar en merge commit) eller `git rebase` (som skapar en ren, linjär historik).",
+    "keywords": [
+      "Divergent Branch",
+      "Parallell utveckling",
+      "Merge",
+      "Rebase"
+    ]
+  },
+  {
+    "id": 94,
+    "question": "Vad innebär det att en Pull Request (PR) är i 'Draft'-status?",
+    "answer": "Draft-status indikerar att utvecklaren **inte anser att koden är färdig** för granskning eller sammanslagning ännu. Det signalerar till maintainers att de ska avvakta med att påbörja en grundlig genomgång. Detta används för att visa att arbetet pågår utan att blockera teamets PR-kö.",
+    "keywords": [
+      "Draft",
+      "Pågående arbete",
+      "Avvakta granskning",
+      "Ofärdig"
+    ]
+  },
+  {
+    "id": 95,
+    "question": "Vad är GitHub Actions och hur relaterar det till DevOps?",
+    "answer": "GitHub Actions är en funktion på GitHub som möjliggör **automatisering av arbetsflöden**, såsom Continuous Integration och Continuous Delivery (CI/CD). Det låter dig definiera skript som körs automatiskt vid händelser som pushar eller pull requests, vilket är en central del av moderna DevOps-metoder.",
+    "keywords": [
+      "GitHub Actions",
+      "CI/CD",
+      "Automatisering",
+      "DevOps"
+    ]
+  },
+  {
+    "id": 96,
+    "question": "Vad gör kommandot `git remote -v`?",
+    "answer": "`git remote -v` visar en lista över alla **fjärrrepositories (remotes)** som är konfigurerade i ditt lokala repository. Det visar namnet på remote (ofta `origin`) samt URL:en för både `fetch` (hämta) och `push` (skicka).",
+    "keywords": [
+      "git remote -v",
+      "Fjärrrepositories",
+      "Origin",
+      "Fetch/Push"
+    ]
+  },
+  {
+    "id": 97,
+    "question": "Hur kan en Merge Conflict se ut i en kodfil, och vilken information ger den dig?",
+    "answer": "En konflikt markeras med specialsymboler som `<<<<<<< HEAD`, `=======` och `>>>>>>> [branch-namn]`. Koden mellan `<<<<<<< HEAD` och `=======` är den version du har i din aktuella branch (`HEAD`), och koden mellan `=======` och `>>>>>>>` är den inkommande versionen från den andra branchen. Du måste manuellt välja vilken version du vill behålla.",
+    "keywords": [
+      "Konfliktsmarkörer",
+      "HEAD",
+      "Manuell redigering",
+      "Välja version"
+    ]
+  },
+  {
+    "id": 98,
+    "question": "Vad är Gits `reflog`?",
+    "answer": "`git reflog` är en logg som visar **historiken över var `HEAD` har pekat** i ditt *lokala* repository. Den inkluderar handlingar som commits, resets och checkouts, även om de har tagits bort från den officiella commit-historiken. Det är användbart för att återhämta sig från misstag som `git reset --hard`.",
+    "keywords": [
+      "git reflog",
+      "Lokal historik",
+      "HEAD-rörelse",
+      "Återhämtning"
+    ]
+  },
+  {
+    "id": 99,
+    "question": "Vad är GitHub Code Spaces?",
+    "answer": "Code Spaces är en GitHub-funktion som erbjuder en **konfigurerad virtuell maskin (VM) eller dev container** i molnet för utveckling. Denna VM är anpassad baserat på projektets behov (t.ex. har den GoLang installerat för ett Go-projekt) och tillåter utvecklare att arbeta direkt i en molnmiljö utan lokal installation.",
+    "keywords": [
+      "Code Spaces",
+      "Virtuell maskin",
+      "Molnmiljö",
+      "Dev Container"
+    ]
+  }
+]

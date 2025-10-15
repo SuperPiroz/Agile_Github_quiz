@@ -1,0 +1,397 @@
+[
+  {
+    "id": 1,
+    "question": "Hur kan man definiera Vattenfallsmetoden (Waterfall)?",
+    "answer": "Det är en traditionell, sekventiell projektmodell där arbetet flödar nedåt genom distinkta faser, som ett vattenfall. En fas måste vara helt klar innan nästa kan påbörjas."
+  },
+  {
+    "id": 2,
+    "question": "Vad är den största nackdelen med Vattenfallsmetoden vid komplex mjukvaruutveckling?",
+    "answer": "Vattenfallsmetoden hanterar inte förändringar som uppstår i kundkrav eller tekniska förhållanden. Om problem hittas i sena faser (som test), kräver det dyr och besvärlig återgång till tidigare faser."
+  },
+  {
+    "id": 3,
+    "question": "Hur kan man kort definiera \"Agila metoder\" eller \"Agilt Mindset\"?",
+    "answer": "Agilt är ett tankesätt (mindset) som innebär att vara lättrörlig, smidig och snabbfotad. Det fokuserar på att hantera förändring konstruktivt, arbeta i tvärfunktionella team och kontinuerligt leverera värde till användaren."
+  },
+  {
+    "id": 4,
+    "question": "Vad är Scrums fem kärnvärden?",
+    "answer": "Kärnvärdena är Engagemang, Mod, Fokus, Öppenhet och Respekt. Dessa värden ger Scrumteamet riktning för dess arbete, handlingar och beteende."
+  },
+  {
+    "id": 5,
+    "question": "Scrums värderingar (Engagemang, Mod, Fokus, Öppenhet, Respekt) bygger förtroende. Vilka är Scrums tre empiriska pelare som detta förtroende bygger på?",
+    "answer": "De tre pelarna är Transparens, Granskning (Inspection) och Anpassning (Adaptation)."
+  },
+  {
+    "id": 6,
+    "question": "Vilket är det primära syftet med Scrums aktiviteter (ceremonier) och artefakter?",
+    "answer": "De är formella tillfällen att granska och anpassa Scrumartefakterna för att uppnå nödvändig transparens. Detta skapar regelbundenhet och minimerar behovet av andra möten."
+  },
+  {
+    "id": 7,
+    "question": "Vilka tre åtaganden (Commitments) är kopplade till Scrums artefakter?",
+    "answer": "Produktbackloggen har Produktmålet, Sprintbackloggen har Sprintmålet, och Inkrementet har Definitionen av Klar."
+  },
+  {
+    "id": 8,
+    "question": "Vad innebär den agila värderingen \"Kundens samarbete framför kontraktsförhandlingar\"?",
+    "answer": "Det betyder att man ska samarbeta med kunden kontinuerligt under utvecklingen. Detta är viktigare än att bara strikt följa ett inledande, fastlåst avtal."
+  },
+  {
+    "id": 9,
+    "question": "Vad är det grundläggande syftet med agila metoder?",
+    "answer": "Att snabbt kunna anpassa sig till förändringar i en komplex miljö. Agilt handlar om att leverera värde och kvalitet till användaren kontinuerligt."
+  },
+  {
+    "id": 10,
+    "question": "Vilken är den första värderingen i det Agila Manifestet (X mer än Y)?",
+    "answer": "Individer och interaktioner framför processer och verktyg."
+  },
+  {
+    "id": 11,
+    "question": "Vad värderas högre än omfattande dokumentation enligt Manifestet?",
+    "answer": "Fungerande mjukvara framför omfattande dokumentation."
+  },
+  {
+    "id": 12,
+    "question": "Vad är viktigare än att slaviskt följa en plan i agil utveckling?",
+    "answer": "Att svara på förändring framför att följa en plan."
+  },
+  {
+    "id": 13,
+    "question": "Vad är viktigare än kontraktsförhandlingar enligt Agila Manifestet?",
+    "answer": "Kundens samarbete framför kontraktsförhandlingar."
+  },
+  {
+    "id": 14,
+    "question": "Vad är det Agila Manifestet en reaktion på?",
+    "answer": "Att planering och dokumentation tidigare värderades högre än att faktiskt leverera värde och fungerande mjukvara."
+  },
+  {
+    "id": 15,
+    "question": "Vilka är de två fundamentala idéerna som Scrum grundar sig på?",
+    "answer": "Empirisk processtyrning (Empirism) och tankegodset i Lean."
+  },
+  {
+    "id": 16,
+    "question": "Vad innebär Empirisk Processtyrning (Empirism) i Scrum?",
+    "answer": "Att kunskap kommer från erfarenhet och att beslut baseras på det som faktiskt är känt."
+  },
+  {
+    "id": 17,
+    "question": "Vilka är Scrums tre pelare som driver empirismen?",
+    "answer": "Transparens, Granskning (Inspection) och Anpassning (Adaptation)."
+  },
+  {
+    "id": 18,
+    "question": "Vad är det huvudsakliga målet med Lean-tänkandet inom agilt?",
+    "answer": "Att reducera slöseri och att fokusera på det väsentliga."
+  },
+  {
+    "id": 19,
+    "question": "Vilka tre specifika ansvarsområden (roller) definierar Scrumteamet?",
+    "answer": "Produktägare, Scrum Master och Utvecklare."
+  },
+  {
+    "id": 20,
+    "question": "Vad är Produktägarens (Product Owner) primära ansvar?",
+    "answer": "Att maximera värdet av produkten som resultatet av teamets arbete. Hen ansvarar också för att rangordna poster i Produktbackloggen."
+  },
+  {
+    "id": 21,
+    "question": "Vilken Scrumroll bestämmer VAD som ska levereras?",
+    "answer": "Produktägaren definierar VAD:et genom att prioritera arbetet."
+  },
+  {
+    "id": 22,
+    "question": "Vad är Scrum Masterns primära ansvar?",
+    "answer": "Ansvarig för att etablera Scrum och öka Scrumteamets effektivitet. Hen är en tjänande ledare (servant leader) som coachar teamet."
+  },
+  {
+    "id": 23,
+    "question": "Vilken Scrumroll hjälper teamet med HUR de arbetar?",
+    "answer": "Scrum Mastern hjälper teamet med HUR:et genom att säkerställa att de samarbetar på bästa sätt."
+  },
+  {
+    "id": 24,
+    "question": "Vad kallas medlemmarna i Scrumteamet som skapar Inkrementet?",
+    "answer": "Utvecklare (Developers). Uttrycket används för att förenkla och inkludera alla specialister i teamet."
+  },
+  {
+    "id": 25,
+    "question": "Vilken Scrumroll har sista ordet om HUR arbetet i Sprinten ska utföras?",
+    "answer": "Utvecklarna har mandat att inom gruppen bestämma hur arbetet ska utföras."
+  },
+  {
+    "id": 26,
+    "question": "Hur stort bör ett Scrumteam vara för att vara lättrörligt?",
+    "answer": "Typiskt 10 personer eller färre."
+  },
+  {
+    "id": 27,
+    "question": "Vad innebär det att ett Scrumteam är självledande (self-managing)?",
+    "answer": "Att teamet har mandat att inom gruppen fatta beslut om vem som gör vad, när och på vilket sätt."
+  },
+  {
+    "id": 28,
+    "question": "Vad är ett tvärfunktionellt team (cross-functional team)?",
+    "answer": "Ett team som har all den nödvändiga kunskap och alla kompetenser som behövs för att ta en produkt från start till mål."
+  },
+  {
+    "id": 29,
+    "question": "Vilka är Scrums tre formella Artefakter?",
+    "answer": "Produktbacklogg, Sprintbacklogg och Inkrementet."
+  },
+  {
+    "id": 30,
+    "question": "Vad är Produktbackloggen?",
+    "answer": "En framväxande, rangordnad lista över allt som behövs för att förbättra produkten. Det är den enda källan till arbetsuppgifter för Scrumteamet."
+  },
+  {
+    "id": 31,
+    "question": "Vad är åtagandet (Commitment) för Produktbackloggen?",
+    "answer": "Produktmålet."
+  },
+  {
+    "id": 32,
+    "question": "Vad är åtagandet (Commitment) för Sprintbackloggen?",
+    "answer": "Sprintmålet."
+  },
+  {
+    "id": 33,
+    "question": "Vad är åtagandet (Commitment) för Inkrementet?",
+    "answer": "Definitionen av Klar (Definition of Done)."
+  },
+  {
+    "id": 34,
+    "question": "Vad är Inkrementet?",
+    "answer": "Ett tydligt, användbart steg mot Produktmålet. Det är ett tillägg till samtliga tidigare Inkrement och måste vara grundligt verifierat."
+  },
+  {
+    "id": 35,
+    "question": "Vad är Definitionen av Klar (DoD)?",
+    "answer": "En formell beskrivning av de kvalitetskrav Inkrementet måste uppfylla för att anses vara slutfört."
+  },
+  {
+    "id": 36,
+    "question": "Vad händer med en Product Backlog-post om den inte uppfyller DoD?",
+    "answer": "Den kan inte levereras eller presenteras utan återförs till Produktbackloggen för framtida överväganden."
+  },
+  {
+    "id": 37,
+    "question": "Vad består Sprintbackloggen av?",
+    "answer": "Sprintmålet, de valda posterna från Produktbackloggen, samt en utförbar plan för att leverera Inkrementet."
+  },
+  {
+    "id": 38,
+    "question": "Vad kallas processen där man bryter ned och definierar poster i Produktbackloggen?",
+    "answer": "Förfining (Refinement), även känt som Backlog Grooming."
+  },
+  {
+    "id": 39,
+    "question": "Vad är en Sprint?",
+    "answer": "Hjärtat i Scrum och en tidsbegränsad behållare för alla aktiviteter. Den varar vanligtvis en månad eller kortare."
+  },
+  {
+    "id": 40,
+    "question": "Hur länge får Sprintplaneringen maximalt pågå för en månadslång Sprint?",
+    "answer": "Maximalt åtta timmar."
+  },
+  {
+    "id": 41,
+    "question": "Vilken är den första frågan som Scrumteamet behandlar under Sprintplaneringen?",
+    "answer": "Fråga ett: Varför är denna Sprint värdefull?"
+  },
+  {
+    "id": 42,
+    "question": "Vad är Sprintmålet (Sprint Goal)?",
+    "answer": "Det enda målet för Sprinten som skapar sammanhållning och målfokusering för Utvecklarna. Utvecklarna förhandlar med Produktägaren om Sprintbackloggens omfattning utan att Sprintmålet påverkas."
+  },
+  {
+    "id": 43,
+    "question": "Vad är syftet med det Dagliga Scrummötet (Daily Stand Up)?",
+    "answer": "Att granska framstegen mot Sprintmålet och att anpassa Sprintbackloggen vid behov."
+  },
+  {
+    "id": 44,
+    "question": "Hur länge får det Dagliga Scrummötet maximalt pågå?",
+    "answer": "Det är en 15 minuter lång aktivitet för Utvecklarna i Scrumteamet."
+  },
+  {
+    "id": 45,
+    "question": "Vad är syftet med Sprintgranskningen (Sprint Review)?",
+    "answer": "Att granska Sprintens utfall, presentera det färdiga Inkrementet och att besluta om kommande anpassningar tillsammans med intressenter."
+  },
+  {
+    "id": 46,
+    "question": "Vilken Scrum-aktivitet syftar till att planera tillvägagångssätt för ökad kvalitet och effektivitet?",
+    "answer": "Sprintretrospektivet (Retro)."
+  },
+  {
+    "id": 47,
+    "question": "Vilken Scrum-ceremoni anses vara Scrums viktigaste ceremoni för kontinuerlig förbättring?",
+    "answer": "Retrospektivet."
+  },
+  {
+    "id": 48,
+    "question": "Vad kallas de konkreta, genomförbara uppgifter som tas fram under ett Retrospektiv?",
+    "answer": "Action Points."
+  },
+  {
+    "id": 49,
+    "question": "Vad är en User Story?",
+    "answer": "Ett sätt att beskriva en arbetsuppgift ur användarens perspektiv. De skrivs ofta i formatet \"Som [typ av användare] vill jag [mål] för att [värde]\"."
+  },
+  {
+    "id": 50,
+    "question": "Vad är MVP (Minimum Viable Product)?",
+    "answer": "Den minsta användbara versionen (1.0) van en lösning som levererar värde. Det är ett smart sätt att prioritera genom att tänka stort men börja litet."
+  },
+  {
+    "id": 51,
+    "question": "Vad är en Roadmap?",
+    "answer": "En lös tidsplan som visar vad som ska göras i kommande sprintar. Den ägs av Produktägaren och kan ändras fram tills en sprint börjar."
+  },
+  {
+    "id": 52,
+    "question": "Vad kallas enheten för att mäta komplexitet eller ansträngning i estimering?",
+    "answer": "Story Points."
+  },
+  {
+    "id": 53,
+    "question": "Vad är syftet med att använda Story Points istället för tid (timmar)?",
+    "answer": "Att skapa ett gemensamt språk för att kommunicera bättre och få en delad bild av hur krävande en uppgift är."
+  },
+  {
+    "id": 54,
+    "question": "Vilket verktyg används för att demokratiskt estimera Story Points?",
+    "answer": "Planning Poker."
+  },
+  {
+    "id": 55,
+    "question": "Vilken nummersekvens används ofta i Planning Poker för att representera Story Points?",
+    "answer": "Fibonacci-sekvensen (t.ex. 1, 2, 3, 5, 8, 13...)."
+  },
+  {
+    "id": 56,
+    "question": "Vad händer i Planning Poker om teamet inte kan enas om en Story Point-siffra?",
+    "answer": "Teamet diskuterar tills man enas, men om det inte går väljer man den högsta siffran."
+  },
+  {
+    "id": 57,
+    "question": "Vad mäter Velocity (Tempo) i ett team?",
+    "answer": "Det mäter antalet Story Points som teamet brukar avsluta per sprint."
+  },
+  {
+    "id": 58,
+    "question": "Varför ska man undvika höga Story Points (som 8, 13, 21) i Sprintbackloggen?",
+    "answer": "För att det som ligger i sprinten ska vara så litet att det går att göra klart inom sprinten."
+  },
+  {
+    "id": 59,
+    "question": "Vad är skillnaden mellan Output och Outcome?",
+    "answer": "Output är antalet saker man gjort (\"vi byggde X features\"), medan Outcome är effekten eller värdet det skapar för användaren."
+  },
+  {
+    "id": 60,
+    "question": "Vad är OKR (Objectives and Key Results)?",
+    "answer": "Ett verktyg för att kommunicera mål där ett inspirerande mål (Objective) mäts genom mätbara resultat (Key Results)."
+  },
+  {
+    "id": 61,
+    "question": "Vad innebär Refinement (Förfining)?",
+    "answer": "Ett möte där teamet diskuterar och uppskattar omfattningen i kommande uppgifter i backloggen. Det syftar till att förkorta den tid som läggs på Sprintplanering."
+  },
+  {
+    "id": 62,
+    "question": "Vilken faktor identifierades som den absolut viktigaste för ett högpresterande team i Googles Project Aristotle?",
+    "answer": "Psykologisk trygghet (Psychological Safety)."
+  },
+  {
+    "id": 63,
+    "question": "Vad innebär psykologisk trygghet?",
+    "answer": "Att teammedlemmarna känner sig trygga att uttrycka sina tankar och visa sårbarhet utan rädsla för negativa konsekvenser."
+  },
+  {
+    "id": 64,
+    "question": "Nämn ett exempel på en annan nyckelfaktor i Project Aristotle, förutom psykologisk trygghet. (Välj en av fyra.)",
+    "answer": "Tillförlitlighet (att alla gör sitt jobb), Struktur och Tydlighet (klara mål), Meningsfullhet eller Påverkan."
+  },
+  {
+    "id": 65,
+    "question": "Vad är syftet med Working Agreements?",
+    "answer": "Att fånga de förväntningar teammedlemmarna har på varandra och minska friktion genom att skapa en gemensam kultur."
+  },
+  {
+    "id": 66,
+    "question": "Vad är Design Studio?",
+    "answer": "En workshopmetod där teamet ritar (skissar) idéer för att skapa samsyn och kommunicera bättre. En bild säger mer än tusen ord."
+  },
+  {
+    "id": 67,
+    "question": "Vad är syftet med User Story Mapping?",
+    "answer": "En visuell övning som hjälper teamet att definiera och prioritera det arbete som skapar den mest tilltalande användarupplevelsen."
+  },
+  {
+    "id": 68,
+    "question": "Vad innebär Timeboxing i Scrum?",
+    "answer": "Att alla Scrumaktiviteter har en fastställd maximal tidsram. Detta skapar regelbundenheit och minimerar onödiga möten."
+  },
+  {
+    "id": 69,
+    "question": "Vad är kännetecknande för Vattenfallsmetoden (Waterfall)?",
+    "answer": "Det är en traditionell, sekventiell modell där en fas måste vara helt klar innan nästa påbörjas. Den hanterar dåligt de förändringar som är vanliga i mjukvaruutveckling."
+  },
+  {
+    "id": 70,
+    "question": "Vad är Kanban?",
+    "answer": "Ett agilt ramverk som visualiserar arbetet på en tavla (Kanban board) för att optimera ett kontinuerligt arbetsflöde."
+  },
+  {
+    "id": 71,
+    "question": "Vad är WIP Limit, en central princip i Kanban?",
+    "answer": "En begränsning på mängden pågående arbete (Work in Progress) i en viss status."
+  },
+  {
+    "id": 72,
+    "question": "Vad är Testdriven Utveckling (TDD), ett koncept från XP?",
+    "answer": "Man bestämmer vad koden ska klara (skriver ett test) innan man skriver själva koden."
+  },
+  {
+    "id": 73,
+    "question": "Vad innebär Continuous Delivery?",
+    "answer": "Att koden deployas (publiceras) löpande in i produkten. Detta minskar risken jämfört med stora \"big bang releases\" där allt släpps på en gång."
+  },
+  {
+    "id": 74,
+    "question": "Vad är Parprogrammering (Pair Programming)?",
+    "answer": "Två personer arbetar tillsammans vid en dator, där en är driver (skriver kod) och den andra är navigatör (granskar och ger förslag)."
+  },
+  {
+    "id": 75,
+    "question": "Vilka roller roterar i Mobbprogrammering?",
+    "answer": "Driver (den som skriver), Guide/Kapten (säger exakt vad som ska skrivas) och Teamet (alla deltar aktivt med förslag)."
+  },
+  {
+    "id": 76,
+    "question": "Vad är skillnaden mellan Gitflow och Trunk-Based Development i branch-strategi?",
+    "answer": "Gitflow använder flera långlivade branches (t.ex. master, develop), medan Trunk-Based Development fokuserar på en enda huvudbranch med kortlivade feature branches."
+  },
+  {
+    "id": 77,
+    "question": "När är Trunk-Based Development idealt att använda?",
+    "answer": "När teamet siktar på kontinuerlig integration och leverans, samt i miljöer där snabba feedback-loopar är avgörande."
+  },
+  {
+    "id": 78,
+    "question": "Nämn ett ramverk som används när flera Scrum-team behöver samarbeta (Skalad Agile).",
+    "answer": "SAFe (Scaled Agile Framework), LeSS (Large-Scale Scrum) eller Scrum of Scrums."
+  },
+  {
+    "id": 79,
+    "question": "Vad är skillnaden mellan Output och Outcome i Scrum-sammanhang?",
+    "answer": "Output i Scrum handlar om vad teamet faktiskt levererar — till exempel en ny funktion, en produktversion eller kod som är klar. Det är själva resultatet av arbetet. Outcome handlar om vilken effekt det levererade arbetet har — till exempel nöjdare kunder, fler användare eller ökad intäkt. Det är alltså värdet eller förändringen som uppstår tack vare outputen."
+  }
+]

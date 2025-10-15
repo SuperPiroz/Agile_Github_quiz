@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "question": "Vad är den grundläggande definitionen av DevOps?",
+    "answer": "DevOps är ett integrerat arbetssätt och en kultur där utveckling (Development) och drift (Operations) förenas i ett sammanhängande flöde. Det handlar om att skapa gemensamt ansvar och samarbete för hela produktens livscykel, från idé till produktion, styrt av mål och mätetal. Denna sammanslagning minskar friktion och gör leveranser mer förutsägbara. Till exempel, istället för att utvecklare kastar kod över en vägg till drift, samarbetar de i ett tvärfunktionellt team med delat ägarskap för driftsäkerheten.",
+    "keywords": [
+      "Kultur och arbetssätt",
+      "Utveckling + Drift",
+      "Gemensamt ansvar"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Varför behövs DevOps i dagens affärsklimat?",
+    "answer": "DevOps behövs eftersom dagens affärsklimat kräver både hög stabilitet och snabba uppdateringar, särskilt när tjänster flyttas till molnplattformar. Traditionella silos mellan team leder till långa ledtider och konflikter mellan snabbhet och stabilitet. Genom att anta DevOps kan företag korta time-to-market och uppnå högre tillförlitlighet. Ett företag som använder DevOps kan släppa en kritisk säkerhetsuppdatering på timmar istället för veckor.",
+    "keywords": [
+      "Korta ledtider",
+      "Högre stabilitet",
+      "Silos lösning"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Vilka är de primära affärsresultaten av en lyckad DevOps-implementering?",
+    "answer": "De primära resultaten inkluderar färre driftstörningar och en klarare koppling mellan tekniska insatser och affärsnytta. Dessutom frigör automatisering tid för innovation, vilket leder till snabbare leverans. Exempelvis kan ett team, tack vare automatisering av repetitiva uppgifter, spendera 20% mer tid på att utveckla nya kundvärdefulla funktioner istället för att hantera manuella releaser.",
+    "keywords": [
+      "Färre störningar",
+      "Tid för innovation",
+      "Affärsnytta"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Vilka är de tre grundläggande principerna, även kända som 'De Tre Vägarna', i DevOps-kulturen?",
+    "answer": "De tre vägarna är: **Flöde**, **Återkoppling (Feedback)** och **Ständig Förbättring**. Dessa principer är ramen som säkerställer att arbete rör sig effektivt genom värdekedjan, att fel fångas tidigt och att lärande blir en kontinuerlig del av arbetet. Till exempel: Användning av Kanban för att visualisera arbetssteg representerar 'Flöde'.",
+    "keywords": [
+      "Flöde",
+      "Feedback",
+      "Ständig förbättring"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Vad är meningen med principen 'Flöde' och hur visualisers den?",
+    "answer": "Flöde innebär att arbete ska röra sig smidigt, snabbt och i en riktning genom hela värdekedjan, från idé till slutkund. Detta uppnås genom att begränsa Work In Progress (WIP) och genom att synliggöra flaskhalsar. Kanban är det vanligaste verktyget för att visuellt hantera flödet och säkerställa att arbetet inte stannar upp.",
+    "keywords": [
+      "Värdekedjan",
+      "WIP-begränsning",
+      "Kanban"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Varför är snabba återkopplingsloopar (Feedback) kritiska i DevOps?",
+    "answer": "Snabba återkopplingsloopar är kritiska eftersom de fångar fel tidigt, vilket dramatiskt minskar kostnaden för att åtgärda dem. När feedbacken är snabb kan teamen snabbt lära sig och justera processen. Ett exempel är när automatiska tester körs vid varje kodincheckning och omedelbart larmar utvecklaren om ett fel, istället för att felet upptäcks dagar senare i produktion.",
+    "keywords": [
+      "Fånga fel tidigt",
+      "Lära av misstag",
+      "Kortare loopar"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Nämn de tre pelarna som utgör DevOps praktiska grund (Automatisera, Mäta, Samarbeta).",
+    "answer": "De tre pelarna är **Automatisera**, **Mäta** och **Samarbeta**. Automatisering är grunden som minskar fel och frigör tid. Mätning (med metoder som MTTR) driver kontinuerlig förbättring genom fakta. Samarbete säkerställer gemensamt ägarskap och öppen kommunikation mellan utveckling och drift. Ett minnesknep är 'AMS' eller att de tre pelarna bär upp kulturen.",
+    "keywords": [
+      "Automatisera",
+      "Mäta",
+      "Samarbeta"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Vad är det huvudsakliga syftet med Automatisering i DevOps?",
+    "answer": "Huvudsyftet med automatisering är att minska risken för mänskliga fel och öka hastigheten och konsistensen i leveransprocessen. Genom att automatisera repetitiva uppgifter som testning och deployment frigörs tid för mer värdeskapande arbete, som innovation och nya funktioner. Att använda 'Infrastructure as Code' är ett exempel på automatisering som säkerställer att infrastrukturen alltid konfigureras korrekt.",
+    "keywords": [
+      "Minska manuella fel",
+      "Ökar konsistens",
+      "Frigör innovationstid"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Vad innebär samarbete (Collaboration) i praktiken för de tvärfunktionella teamen?",
+    "answer": "Samarbete innebär att tvärfunktionella team tar gemensamt ansvar för hela produktens livscykel, från idé till drift, vilket bryter ner silos. Detta kräver öppen kommunikation, gemensam dokumentation och delat ägarskap. Ett praktiskt exempel är 'blameless postmortems', där teamet fokuserar på systemfel och processförbättringar efter en incident, snarare än att skuldbelägga individer.",
+    "keywords": [
+      "Delat ägarskap",
+      "Blameless postmortems",
+      "Tvärfunktionella team"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Vad innebär Continuous Integration (CI) och vad är nyckeln till att lyckas med det?",
+    "answer": "Continuous Integration (CI) är processen där utvecklare ofta integrerar sina kodändringar i ett gemensamt repository. Varje gång ny kod pushas körs automatiska tester och byggen. Nyckeln är att integrera **ofta**, inte sällan, vilket snabbt ger omedelbar feedback och gör att fel upptäcks och åtgärdas tidigt. Detta minimerar kostsamma merge-problem och teknisk skuld.",
+    "keywords": [
+      "Integrera ofta",
+      "Automatiska tester",
+      "Tidig defektupptäckt"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Vad står Continuous Delivery (CD) för och hur minskar det risken vid releaser?",
+    "answer": "Continuous Delivery (CD) är processen att automatiskt ta kodartefakter från ett paketstadium till produktion genom styrda kvalitetsportar (gates). CD minskar risken genom att göra releaser till en förutsägbar och repeterbar aktivitet. Viktigt är att ha inbyggda strategier för rollback och versionskontroll. Exempelvis kan en 'gate' vara att koden måste klara en säkerhetsskanning innan den tillåts att distribueras.",
+    "keywords": [
+      "Distributionsautomation",
+      "Styrda gates",
+      "Rollback"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Vad är en Deployment Pipeline?",
+    "answer": "En deployment pipeline är en serie automatiserade steg som tar koden hela vägen från utveckling till produktion. Varje steg (som Commit, Build, Test, Deploy till staging) verifierar kvaliteten och ger snabb återkoppling. Om ett steg misslyckas kan processen stoppas omedelbart. Det är alltså det centrala maskineriet som möjliggör både CI och CD.",
+    "keywords": [
+      "Automatiserade steg",
+      "Från kod till prod",
+      "Kvalitetsverifiering"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Vilka är DevOps historiska rötter?",
+    "answer": "DevOps rötter går tillbaka till 2007–2008, och det växte fram ur behovet att förena snabb agil utveckling med kravet på stabil drift. Metodiken har influerats starkt av principer från agil utveckling och Lean IT, särskilt gällande flödeseffektivitet och eliminering av slöseri. Exempelvis kommer idén om korta iterationer från det agila arbetssättet.",
+    "keywords": [
+      "Agile",
+      "Lean IT",
+      "2007–2008"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Vad är fokus och huvudkontroll i livscykelsteget 'Plan'?",
+    "answer": "I Plan-steget ligger fokus på att fånga krav, definiera backloggen och skapa tekniska specifikationer som är spårbara till affärsmålen. Huvudkontrollen i detta steg är Prioritering. Exempelvis definierar teamet en ny funktion som en post i backloggen och säkerställer att den är prioriterad baserat på förväntat kundvärde.",
+    "keywords": [
+      "Krav och backlog",
+      "Prioritering",
+      "Spårbarhet till mål"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Vad gör teamet i livscykelsteget 'Create'?",
+    "answer": "I Create-steget sker själva kodningen och implementeringen av de definierade funktionerna. Teamen sätter även upp reproducerbara miljöer och implementerar den förberedande automatiseringen för bygg och lokal testning. Huvudkontrollen här är Reproducerbarhet, vilket minskar handovers och felaktigheter mellan miljöerna.",
+    "keywords": [
+      "Kodning",
+      "Reproducerbara miljöer",
+      "Byggscript"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Vad är nyckelartefakten och huvudkontrollen i 'Verify'-steget?",
+    "answer": "Verify innebär kontinuerlig verifiering och testautomation för att upprätthålla kvalitet. Nyckelartefakten är Testresultat, och huvudkontrollen är Kvalitetsport (Quality Gate). Målet är att automatiskt köra tester och kodgranskning så att processen blockeras om koden inte uppfyller kvalitetskraven. Ett exempel är att automatiskt stoppa deploymenten om enhetstesterna misslyckas.",
+    "keywords": [
+      "Testresultat",
+      "Kvalitetsport",
+      "Kontinuerlig testning"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Vilken roll spelar steget 'Package' i DevOps-livscykeln?",
+    "answer": "Package är steget där applikationer paketeras och versionskontrolleras, vilket genererar spårbara artefakter. Denna fas är kritisk eftersom den ger möjlighet till snabb och trygg rollback vid fel. Exempelvis får varje version ett unikt ID, och den paketerade artefakten lagras i ett repository redo för deployment.",
+    "keywords": [
+      "Versionshantering",
+      "Artefakter",
+      "Rollback"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Vad är syftet med steget 'Configuration' och vilken teknik används oftast?",
+    "answer": "Syftet med Configuration är att hantera infrastruktur och miljöer på ett säkert och konsekvent sätt över hela leveranskedjan. Den viktigaste tekniken här är Infrastruktur som Kod (Infrastructure as Code, IaC). IaC säkerställer att miljöer är reproducerbara, vilket minskar variation och risken för driftstörningar. Ett team kan använda IaC för att återskapa en exakt servermiljö automatiskt.",
+    "keywords": [
+      "Infrastruktur som Kod (IaC)",
+      "Reproducerbar miljö",
+      "Konsekvens"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Hur säkerställer 'Monitor'-steget att feedback-loopen sluts?",
+    "answer": "Monitorering (övervakning) ger realtidsinsikt i prestanda, resursutnyttjande och användarupplevelse. Den data som samlas in – till exempel loggar, prestandamått och alerts – driver förbättringar i nästa planeringscykel. Detta sluter feedback-loopen genom att driftdata omvandlas till nya krav och uppgifter för utvecklingsteamet. Exempel: Övervakningsdata visar att en sida är för långsam, vilket leder till att en prestandaoptimering planeras i nästa sprint.",
+    "keywords": [
+      "Realtidsinsikt",
+      "Prestandaövervakning",
+      "Driver förbättring"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Vilket talesätt används ofta inom DevOps för att betona vikten av mätning?",
+    "answer": "Talesättet är 'You can't improve what you don't measure' (Du kan inte förbättra det du inte mäter). Mätning är avgörande för att fatta faktabaserade beslut och identifiera flaskhalsar. Genom att mäta nyckeltal som deployfrekvens och MTTR kan teamet objektivt bedöma sin prestation och rikta förbättringsinsatserna rätt.",
+    "keywords": [
+      "Faktabaserade beslut",
+      "Mätetal",
+      "Förbättring"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Definiera mätetalet 'Deployfrekvens' och vad det indikerar.",
+    "answer": "Deployfrekvens mäter hur ofta ett team lyckas leverera kod till produktion (antal releaser per tidsperiod). En hög frekvens indikerar att teamet har en automatiserad och stabil process som tillåter små, snabba och lågriskförändringar. Toppteam deployar avsevärt oftare än genomsnittet, vilket är kopplat till högre innovationstakt.",
+    "keywords": [
+      "Antal releaser",
+      "Snabbhet",
+      "Låg risk"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Vad representerar mätetalet 'Ledtid' i en DevOps-pipeline?",
+    "answer": "Ledtid mäter den totala tiden från det att en kodförändring checkas in (commit) tills dess att den körs i produktion och levererar värde. Målet med DevOps är att dramatiskt korta denna tid. Kortare ledtid innebär snabbare tid till värde (time-to-value) och snabbare respons på kundbehov. Exempel: Ett team strävar efter att ha en ledtid på under en timme, snarare än flera veckor.",
+    "keywords": [
+      "Commit till produktion",
+      "Time-to-value",
+      "Hastighet"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Vad står MTTR för och varför är det viktigt för driftsäkerheten?",
+    "answer": "MTTR står för Mean Time To Recovery (Medeltid till Återställning) och är den tid det tar att återställa en tjänst till normal drift efter ett fel eller en incident. Ett lågt MTTR är kritiskt för stabiliteten och visar att organisationen har effektiva processer för felsökning, rollback och incidenthantering. Att ha snabb rollback-kapacitet är ett sätt att hålla MTTR lågt.",
+    "keywords": [
+      "Medeltid till Återställning",
+      "Incidenthantering",
+      "Rollback"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Hur bidrar tvärfunktionella arbetsflöden till att minska onödiga 'handovers'?",
+    "answer": "I traditionella silos orsakar handovers mellan utveckling, test och drift långa väntetider och missförstånd. Tvärfunktionella arbetsflöden, där alla roller finns i samma team, tar bort dessa gränsövergångar. Teamet tar gemensamt ansvar för hela kedjan, vilket resulterar i färre fel vid release och en kortare process. Exempel: Utvecklaren vet direkt hur koden ska deployas utan att behöva skicka en ticket till drift.",
+    "keywords": [
+      "Färre fel",
+      "Handovers",
+      "Tvärfunktionella"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Vilka bakgrundskällor populariserade DevOps-idéerna genom konkreta råd och principer?",
+    "answer": "DevOps-idéerna populariserades genom inflytelserika böcker som 'The Phoenix Project', 'The Unicorn Project' och 'The DevOps Handbook'. Dessa böcker gav konkreta råd, case och principer som hjälpte organisationer att förstå och implementera förändringarna. De beskrev hur konflikter mellan development och drift kunde lösas genom flödeseffektivitet och automation.",
+    "keywords": [
+      "The Phoenix Project",
+      "The Unicorn Project",
+      "Konkreta case"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Vad är den främsta best practice för Continuous Integration (CI) gällande incheckning av kod?",
+    "answer": "Den främsta best practice är att utvecklare ska **committa ofta till main/trunk**. Att committa ofta, kombinerat med snabba automatiska tester, säkerställer att koden alltid är i ett fungerande skick. Detta minskar risken för stora och svårlösta integrationskonflikter som uppstår när man checkar in stora kodblock sällan. Det är även en best practice att hålla 'builds' snabba, helst under 10 minuter.",
+    "keywords": [
+      "Committa ofta",
+      "Main/Trunk",
+      "Snabba builds"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Hur hanterar DevOps-metoder utmaningen med otydliga ansvarsområden?",
+    "answer": "Otydliga ansvarsområden hanteras genom att skapa tvärfunktionella team med tydligt gemensamt ansvar för leveranser och driftsäkerhet. När teamet äger produkten från idé till produktion, minskar risken för att viktiga steg missas eller att problem ignoreras i överlämningar. Detta leder direkt till färre fel vid release.",
+    "keywords": [
+      "Tvärfunktionella team",
+      "Tydliga ansvar",
+      "Gemenskapsdriven praxis"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Vad är den viktigaste aspekten av versionskontroll i steget 'Package'?",
+    "answer": "Versionskontroll är avgörande för att ge full spårbarhet för alla kodändringar och för att möjliggöra trygg återställning (rollback). Genom att alla artefakter och konfigurationer versionshanteras kan teamet exakt veta vad som deployerades när och vid behov snabbt återgå till en tidigare, stabil version. Exempel: Att veta exakt vilken version av mjukvaran och vilken konfiguration som körs i produktion är spårbarhet.",
+    "keywords": [
+      "Spårbarhet",
+      "Versionskontroll",
+      "Trygg återställning"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Hur säkerställs stabilitet och minskad risk vid distribution av mjukvara (CD)?",
+    "answer": "Stabilitet säkerställs genom att kodifiera releaseprocesserna för konsekventa driftsättningar, använda automatiserade tester i varje steg och tillämpa tydliga rollback-strategier. Processen ska vara låg-risk, och det uppnås genom att testa i produktionsliknande miljöer och införa gates för godkännande. Exempel: En 'Canary Release' där den nya koden endast exponeras för en liten del av användarbasen först.",
+    "keywords": [
+      "Standardiserade metoder",
+      "Låg-risk release",
+      "Testa i Prod-miljö"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Vilken roll spelar 'strukturerade feedback-loopar' i kommunikationsutmaningar?",
+    "answer": "Strukturerade feedback-loopar adresserar utmaningen med otydlig kommunikation genom att formalisera och snabba upp informationsflödet. Detta leder till snabbare problemlösning och lärande över teamgränserna. Regelbundna retrospektiver är ett exempel på en strukturerad feedback-loop som omvandlar misstag till lärdomar för framtida processer.",
+    "keywords": [
+      "Snabbare problemlösning",
+      "Retrospektiver",
+      "Öppen kommunikation"
+    ]
+  }
+]
